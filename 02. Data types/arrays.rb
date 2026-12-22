@@ -5,6 +5,8 @@ puts "---Creating arrays---"
 empty = []
 numbers = [1, 2, 3, 4] 
 mixed = ["banana", 1, nil, "three"]
+
+
 cars = ["Chevrolet", "Ferrari", "Fiat", "Ford", "Fiat"]
 
 

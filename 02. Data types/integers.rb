@@ -1,3 +1,2 @@
 # Integers
-# Concept: (fill in)
-# Gotcha: (fill in)
+# Concept: numbers
