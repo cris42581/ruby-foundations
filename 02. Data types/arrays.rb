@@ -1,5 +1,5 @@
 # Arrays
-# Concept: ordered lists of values between square brackets.
+# Concept: lists of values between square brackets.
 
 puts "---Creating arrays---"
 empty = []

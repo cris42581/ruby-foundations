@@ -1,3 +1,5 @@
 # nil
-# Concept: (fill in)
-# Gotcha: (fill in)
+# Concept: represents "no value".
+
+puts "--Creating nil--"
+nickname = "nil"

@@ -1,3 +1,4 @@
 # Strings
-# Concept: (fill in)
-# Gotcha: (fill in)
+# Concept: 
+
+puts "--Creating strings--"
