@@ -1,3 +1,2 @@
 # Comparison operators
-# Concept: (fill in)
-# Gotcha: (fill in)
+# Concept: symbols used to compare two values and return a boolean.

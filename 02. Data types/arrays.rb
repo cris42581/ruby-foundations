@@ -3,7 +3,7 @@
 
 puts "---Creating arrays---"
 empty = []
-numbers = [1, 2, 3, 4] 
+numbers = [1, 2, 3, 4]
 mixed = ["banana", 1, nil, "three"]
 
 
@@ -18,7 +18,7 @@ puts "4. Third (index -2) → #{cars[-2]}"
 
 
 puts "---Slicing---"
-puts "#{cars[1, 2]}"   
+puts "#{cars[1, 2]}"
 puts "#{cars[0...3]}"
 puts "#{cars[2..]}"
 puts "#{cars[-2..]}"
@@ -26,7 +26,7 @@ puts "#{cars[5, 1]}"
 
 
 puts "---Cheking---"
-puts cars.include?("banana") 
+puts cars.include?("banana")
 puts cars.index("Fiat")
 puts cars.empty?
 puts cars.count
@@ -42,4 +42,3 @@ puts cars.pop                        # removes and returns the last one
 puts cars.shift                      # removes and returns the first one
 puts cars.delete("Toyota")
 puts cars.delete_at(3)
-
